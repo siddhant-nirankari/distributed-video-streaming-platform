@@ -1,0 +1,13 @@
+{
+  "name": "processing-worker",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --env-file=.env index.js"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4",
+    "mongoose": "^8.9.0",
+    "redis": "^6.4.0"
+  }
+}

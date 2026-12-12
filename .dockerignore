@@ -1,0 +1,8 @@
+**/node_modules
+**/dist
+**/.git
+**/.env
+processing-worker/work
+ourcloud/storage-node/data*
+ourcloud/storage-node/storage*
+*.bin

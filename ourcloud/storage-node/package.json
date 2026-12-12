@@ -1,0 +1,12 @@
+{
+  "name": "storage-node",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "nodes": "node start-nodes.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "redis": "^4.7.0"
+  }
+}
